@@ -6,12 +6,12 @@
     "require": {
         "php": "^8.5.12",
         "dedoc/scramble": "^0.13.42",
-        "illuminate/contracts": "^13.0",
-        "illuminate/database": "^13.0",
-        "illuminate/http": "^13.0",
-        "illuminate/routing": "^13.0",
-        "illuminate/support": "^13.0",
-        "illuminate/view": "^13.0"
+        "illuminate/contracts": "^13.46",
+        "illuminate/database": "^13.46",
+        "illuminate/http": "^13.46",
+        "illuminate/routing": "^13.46",
+        "illuminate/support": "^13.46",
+        "illuminate/view": "^13.46"
     },
     "require-dev": {
         "larastan/larastan": "^3.13",
